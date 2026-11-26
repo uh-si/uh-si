@@ -22,12 +22,12 @@ Up to 10 people with their own colours, month/week/day/agenda view, recurring ev
 ## 💬 HA Chat
 
 **A private messenger for Home Assistant – for the family on the phone, tablet and PC.**
-Direct chats and groups, photos, files and location, reactions and replies, push notifications through the Companion app, and a "Home" channel where your automations can ask questions with answer buttons.
+Direct chats and groups, photos, files and location, reactions and replies, push notifications through the Companion app, and a "Home" channel where your automations can ask questions with answer buttons. In English and German.
 
 [![Open in your Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Open%20in%20Marketplace-18BCF2?logo=homeassistant&logoColor=white&style=for-the-badge)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=uh-si&repository=ha-chat&category=integration)
 [![Repository](https://img.shields.io/badge/GitHub-ha--chat-24292f?logo=github&style=for-the-badge)](https://github.com/uh-si/ha-chat)
 
-[![HA Chat](https://raw.githubusercontent.com/uh-si/ha-chat/main/images/overview.png)](https://github.com/uh-si/ha-chat)
+[![HA Chat](https://raw.githubusercontent.com/uh-si/ha-chat/main/images/overview-en.png)](https://github.com/uh-si/ha-chat)
 
 ---
 
