@@ -54,3 +54,4 @@ Jedes Projekt lässt sich mit einem Klick über den **Marketplace** von Home Ass
 So geht's: **Im Marketplace öffnen** antippen (oder in Home Assistant **Einstellungen → Marketplace → Über Link hinzufügen** und den Repository-Link eingeben), **Installieren**, Home Assistant neu starten und unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** einrichten. Updates erscheinen danach unter **Einstellungen → Updates**.
 
 Die ausführlichen Bedienungsanleitungen (PDF) liegen jeweils im Ordner `docs` des Projekts.
+
