@@ -1,4 +1,4 @@
-# Home Assistant projects by uh-si
+# Home Assistant and other usefull projects by uh-si
 
 Custom integrations for [Home Assistant](https://www.home-assistant.io/) – made for families, fully local, no cloud.
 Each project installs with one click through the **Home Assistant Marketplace** (Home Assistant 2026.11 or newer).
