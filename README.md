@@ -1,6 +1,6 @@
 # Home Assistant and other useful projects by uh-si
 
-Custom integrations for [Home Assistant](https://www.home-assistant.io/) – made for families, fully local, no cloud – and a self-hosted VPN server.
+Custom integrations for [Home Assistant](https://www.home-assistant.io/) – made for families, fully local, no cloud – plus a self-hosted VPN server and a self-hosted service for sending large files and confidential messages securely.
 Each Home Assistant project installs with one click through the **Home Assistant Marketplace** (Home Assistant 2026.11 or newer).
 
 *Deutsch weiter unten.*
@@ -43,6 +43,18 @@ A Windows program sets up an Ubuntu or Debian server over SSH. Then you manage e
 
 ---
 
+## ✉️ email. einfach. sicher.
+
+**Send large files and confidential messages securely – from your own server, with your own e-mail address.**
+Large files as download links, encrypted messages that open only with a password, upload requests for your customers, electronic signatures with the finger, document scanning with the smartphone, letters and mail merge, virus scanning and two-factor sign-in. Recipients need no account and no app. A program for Windows, macOS or Linux installs it on an Ubuntu server with one click. Web interface in German, recipient pages in German and English.
+
+[![Download](https://img.shields.io/badge/Download-Latest%20release-1f6f5c?logo=windows&logoColor=white&style=for-the-badge)](https://github.com/uh-si/email-einfach-sicher/releases/latest)
+[![Repository](https://img.shields.io/badge/GitHub-email--einfach--sicher-24292f?logo=github&style=for-the-badge)](https://github.com/uh-si/email-einfach-sicher)
+
+[![email. einfach. sicher.](https://raw.githubusercontent.com/uh-si/email-einfach-sicher/main/assets/promo-overview-en.png)](https://github.com/uh-si/email-einfach-sicher)
+
+---
+
 ## How to install
 
 1. Select **Open in Marketplace** for the project you want – or open **Settings → Marketplace → Add from link** in Home Assistant and enter the repository link.
@@ -53,11 +65,13 @@ Updates then appear under **Settings → Updates**. Problems and ideas: please u
 
 **VPN-Panel** is not a Home Assistant integration: download `VPN-Installer-<version>.zip` from its [releases](https://github.com/uh-si/vpn-panel/releases/latest), start `VPN-Installer.exe` and follow the manual included.
 
+**email. einfach. sicher.** is not a Home Assistant integration either: download `email-einfach-sicher-<version>.zip` from its [releases](https://github.com/uh-si/email-einfach-sicher/releases/latest), start the installer for your computer from the folder `installer-programme` and follow the installation manual included.
+
 ---
 
 ## Deutsch
 
-**Integrationen für Home Assistant – für die Familie gemacht, komplett lokal, ohne Cloud – und ein selbst gehosteter VPN-Server.**
+**Integrationen für Home Assistant – für die Familie gemacht, komplett lokal, ohne Cloud – dazu ein selbst gehosteter VPN-Server und ein selbst gehosteter Dienst für den sicheren Versand großer Dateien und vertraulicher Nachrichten.**
 Jedes Home-Assistant-Projekt lässt sich mit einem Klick über den **Marketplace** von Home Assistant installieren (ab Home Assistant 2026.11).
 
 | Projekt | Beschreibung | Installation |
@@ -65,10 +79,13 @@ Jedes Home-Assistant-Projekt lässt sich mit einem Klick über den **Marketplace
 | **[Familienkalender](https://github.com/uh-si/familienkalender)** | Gemeinsamer Familienkalender fürs Wandtablet, Handy und den PC – mit Erinnerungen, Sprachansagen, Feiertagen und Schulferien. | [Im Marketplace öffnen](https://my.home-assistant.io/redirect/marketplace_repository/?owner=uh-si&repository=familienkalender&category=integration) |
 | **[HA Chat](https://github.com/uh-si/ha-chat)** | Privater Messenger für die Familie – Chats, Gruppen, Fotos, Standort und Push-Mitteilungen, dazu der Kanal „Home“ für Automationen. | [Im Marketplace öffnen](https://my.home-assistant.io/redirect/marketplace_repository/?owner=uh-si&repository=ha-chat&category=integration) |
 | **[VPN-Panel](https://github.com/uh-si/vpn-panel)** | Eigener WireGuard- und OpenVPN-Server mit Weboberfläche, per Klick von Windows auf Ubuntu/Debian installiert – Benutzer, 2FA, Site-to-Site, Backups, Selbstheilung. | [Download (Release)](https://github.com/uh-si/vpn-panel/releases/latest) |
+| **[email. einfach. sicher.](https://github.com/uh-si/email-einfach-sicher)** | Große Dateien und vertrauliche Nachrichten sicher versenden – vom eigenen Server, mit der eigenen Mailadresse. Mit Upload-Anfragen, elektronischer Unterschrift, Scannen per Smartphone, Serienversand, Virenprüfung und 2FA. | [Download (Release)](https://github.com/uh-si/email-einfach-sicher/releases/latest) |
 
 So geht's: **Im Marketplace öffnen** antippen (oder in Home Assistant **Einstellungen → Marketplace → Über Link hinzufügen** und den Repository-Link eingeben), **Installieren**, Home Assistant neu starten und unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** einrichten. Updates erscheinen danach unter **Einstellungen → Updates**.
 
 Das **VPN-Panel** ist keine Home-Assistant-Integration: `VPN-Installer-<Version>.zip` unter [Releases](https://github.com/uh-si/vpn-panel/releases/latest) herunterladen, `VPN-Installer.exe` starten und der beiliegenden Anleitung folgen.
 
-Die ausführlichen Bedienungsanleitungen (PDF) liegen jeweils im Ordner `docs` des Projekts.
+Auch **email. einfach. sicher.** ist keine Home-Assistant-Integration: `email-einfach-sicher-<Version>.zip` unter [Releases](https://github.com/uh-si/email-einfach-sicher/releases/latest) herunterladen, im Ordner `installer-programme` das passende Installationsprogramm (Windows, macOS oder Linux) starten und der beiliegenden Installationsanleitung folgen.
+
+Die ausführlichen Bedienungsanleitungen (PDF) liegen jeweils im Ordner `docs` des Projekts, bei **email. einfach. sicher.** im Hauptordner und im Release-ZIP.
 
