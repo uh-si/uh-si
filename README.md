@@ -1,6 +1,6 @@
 # Home Assistant and other useful projects by uh-si
 
-Custom integrations for [Home Assistant](https://www.home-assistant.io/) – made for families, fully local, no cloud – plus a self-hosted VPN server and a self-hosted service for sending large files and confidential messages securely.
+Custom integrations for [Home Assistant](https://www.home-assistant.io/) – made for home and family, fully local, no cloud – plus a self-hosted VPN server and a self-hosted service for sending large files and confidential messages securely.
 Each Home Assistant project installs with one click through the **Home Assistant Marketplace** (Home Assistant 2026.11 or newer).
 
 *Deutsch weiter unten.*
@@ -28,6 +28,18 @@ Direct chats and groups, photos, files and location, reactions and replies, push
 [![Repository](https://img.shields.io/badge/GitHub-ha--chat-24292f?logo=github&style=for-the-badge)](https://github.com/uh-si/ha-chat)
 
 [![HA Chat](https://raw.githubusercontent.com/uh-si/ha-chat/main/images/overview.png)](https://github.com/uh-si/ha-chat)
+
+---
+
+## ☢️ Radiacode Analysis
+
+**Your Radiacode radiation detector in Home Assistant – with its own Bluetooth connection and nuclide identification.**
+Readings and device settings, which source is behind the radiation, live analysis against your own background, sample measurements in becquerels per kilogram for food and mushrooms, a radon indicator, PDF measurement reports, a spectrogram and imports from the Radiacode app. In English and German.
+
+[![Open in your Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Open%20in%20Marketplace-18BCF2?logo=homeassistant&logoColor=white&style=for-the-badge)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=uh-si&repository=ha-radiacode-analysis&category=integration)
+[![Repository](https://img.shields.io/badge/GitHub-ha--radiacode--analysis-24292f?logo=github&style=for-the-badge)](https://github.com/uh-si/ha-radiacode-analysis)
+
+[![Radiacode Analysis](https://raw.githubusercontent.com/uh-si/ha-radiacode-analysis/main/images/en/overview.png)](https://github.com/uh-si/ha-radiacode-analysis)
 
 ---
 
@@ -71,13 +83,14 @@ Updates then appear under **Settings → Updates**. Problems and ideas: please u
 
 ## Deutsch
 
-**Integrationen für Home Assistant – für die Familie gemacht, komplett lokal, ohne Cloud – dazu ein selbst gehosteter VPN-Server und ein selbst gehosteter Dienst für den sicheren Versand großer Dateien und vertraulicher Nachrichten.**
+**Integrationen für Home Assistant – für Zuhause und Familie gemacht, komplett lokal, ohne Cloud – dazu ein selbst gehosteter VPN-Server und ein selbst gehosteter Dienst für den sicheren Versand großer Dateien und vertraulicher Nachrichten.**
 Jedes Home-Assistant-Projekt lässt sich mit einem Klick über den **Marketplace** von Home Assistant installieren (ab Home Assistant 2026.11).
 
 | Projekt | Beschreibung | Installation |
 |---|---|---|
 | **[Familienkalender](https://github.com/uh-si/familienkalender)** | Gemeinsamer Familienkalender fürs Wandtablet, Handy und den PC – mit Erinnerungen, Sprachansagen, Feiertagen und Schulferien. | [Im Marketplace öffnen](https://my.home-assistant.io/redirect/marketplace_repository/?owner=uh-si&repository=familienkalender&category=integration) |
 | **[HA Chat](https://github.com/uh-si/ha-chat)** | Privater Messenger für die Familie – Chats, Gruppen, Fotos, Standort und Push-Mitteilungen, dazu der Kanal „Home“ für Automationen. | [Im Marketplace öffnen](https://my.home-assistant.io/redirect/marketplace_repository/?owner=uh-si&repository=ha-chat&category=integration) |
+| **[Radiacode Analyse](https://github.com/uh-si/ha-radiacode-analysis)** | Dein Radiacode-Strahlenmessgerät in Home Assistant – mit eigener Bluetooth-Anbindung, Nuklid-Erkennung, Bq/kg für Lebensmittel und Pilze, Radon-Anzeige, Messprotokollen als PDF und Importen aus der Radiacode-App. | [Im Marketplace öffnen](https://my.home-assistant.io/redirect/marketplace_repository/?owner=uh-si&repository=ha-radiacode-analysis&category=integration) |
 | **[VPN-Panel](https://github.com/uh-si/vpn-panel)** | Eigener WireGuard- und OpenVPN-Server mit Weboberfläche, per Klick von Windows auf Ubuntu/Debian installiert – Benutzer, 2FA, Site-to-Site, Backups, Selbstheilung. | [Download (Release)](https://github.com/uh-si/vpn-panel/releases/latest) |
 | **[email. einfach. sicher.](https://github.com/uh-si/email-einfach-sicher)** | Große Dateien und vertrauliche Nachrichten sicher versenden – vom eigenen Server, mit der eigenen Mailadresse. Mit Upload-Anfragen, elektronischer Unterschrift, Scannen per Smartphone, Serienversand, Virenprüfung und 2FA. | [Download (Release)](https://github.com/uh-si/email-einfach-sicher/releases/latest) |
 
